@@ -1,4 +1,6 @@
 
+if global.velG < 0 image_xscale = -1
+else if global.velG > 0 image_xscale = 1
 var up = keyboard_check_pressed(vk_space)
 var chao = place_meeting(x,y+1,Obj_colison)
 
@@ -8,7 +10,10 @@ yvel += g
 
 if (chao ) {
 	estado = "normal"
+     if global.velG > 0 || global.velG < 0 sprite_index = spr_corredor_correndo_normal
+	 if global.velG = 0 sprite_index = spr_corredor_parado
 	if (up){
+		sprite_index = spr_core_pulando
 		estado = "ar"
     yvel = altura_pulo
 	}
@@ -18,6 +23,7 @@ if (chao ) {
 if (! place_meeting(x,y+yvel,Obj_colison)) {
     y += yvel;
 } else {
+	
     yvel = 0;
 }
 

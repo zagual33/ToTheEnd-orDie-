@@ -1,0 +1,1 @@
+if sprite_index = spr_core_pulando image_index = 7
