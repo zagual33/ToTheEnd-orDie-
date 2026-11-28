@@ -38,6 +38,7 @@
     {"id":{"name":"Obj_colison","path":"objects/Obj_colison/Obj_colison.yy",},},
     {"id":{"name":"Obj_corredor","path":"objects/Obj_corredor/Obj_corredor.yy",},},
     {"id":{"name":"Obj_gerador","path":"objects/Obj_gerador/Obj_gerador.yy",},},
+    {"id":{"name":"Obj_hurts_na_tela","path":"objects/Obj_hurts_na_tela/Obj_hurts_na_tela.yy",},},
     {"id":{"name":"Obj_obstaculo_destroww","path":"objects/Obj_obstaculo_destroww/Obj_obstaculo_destroww.yy",},},
     {"id":{"name":"Obj_obstaculo","path":"objects/Obj_obstaculo/Obj_obstaculo.yy",},},
     {"id":{"name":"Obj_soco","path":"objects/Obj_soco/Obj_soco.yy",},},

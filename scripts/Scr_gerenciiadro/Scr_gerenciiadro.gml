@@ -2,3 +2,12 @@ global.velG= 0;
 
 
 
+
+
+
+
+
+
+//draw_text_ext_transformed()
+//
+

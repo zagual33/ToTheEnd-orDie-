@@ -1,2 +1,2 @@
-velx +=2
+velx +=1
 alarm[1] = 300
