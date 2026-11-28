@@ -44,6 +44,7 @@
     {"id":{"name":"Spr_colisor","path":"sprites/Spr_colisor/Spr_colisor.yy",},},
     {"id":{"name":"Spr_corredor","path":"sprites/Spr_corredor/Spr_corredor.yy",},},
     {"id":{"name":"Spr_obstaculo","path":"sprites/Spr_obstaculo/Spr_obstaculo.yy",},},
+    {"id":{"name":"Spr_soco","path":"sprites/Spr_soco/Spr_soco.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",

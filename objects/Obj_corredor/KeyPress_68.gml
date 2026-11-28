@@ -1,1 +1,1 @@
-global.velG = 5
+global.velG = velx

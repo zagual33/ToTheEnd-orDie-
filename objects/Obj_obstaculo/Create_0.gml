@@ -1,1 +1,0 @@
-vel = global.velG

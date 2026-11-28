@@ -1,16 +1,24 @@
-	if (keyboard_check_released(vk_space))
-		{
-			y -= 100
-			alarm[1] = 30
-		}
+
+var up = keyboard_check_pressed(vk_space)
+var chao = place_meeting(x,y+1,Obj_colison)
 
 
-if (!place_meeting(x,y,Obj_colison))
-{
-	
+yvel += g
 
-			//gravidade puxa
-			y += g
-			
+
+if (chao ) {
+	if (up){
+    yvel = altura_pulo
+	}
 }
+
+
+if (! place_meeting(x,y+yvel,Obj_colison)) {
+    y += yvel;
+} else {
+    yvel = 0;
+}
+
+
+
 
