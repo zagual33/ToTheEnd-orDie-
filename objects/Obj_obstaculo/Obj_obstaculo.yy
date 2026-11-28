@@ -9,8 +9,8 @@
   "name":"Obj_obstaculo",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objetos",
-    "path":"folders/Objetos.yy",
+    "name":"obstaculos",
+    "path":"folders/Objetos/obstaculos.yy",
   },
   "parentObjectId":null,
   "persistent":false,

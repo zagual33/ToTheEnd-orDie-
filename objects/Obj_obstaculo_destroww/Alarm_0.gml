@@ -1,1 +1,2 @@
-Obj_corredor.velx = Obj_corredor.velx2 
+global.velG = 5
+Obj_corredor.estado = "normal"

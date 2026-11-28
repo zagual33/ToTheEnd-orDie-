@@ -36,3 +36,35 @@ if (place_meeting(x+1,y,Obj_obstaculo))
 }
 
 
+if (keyboard_check_pressed(ord("D"))){   global.velG = velx ;sprite_index = spr_corredor_correndo_normal  }
+if (keyboard_check_pressed(ord("A"))){   global.velG = -2 ;sprite_index = spr_corredor_correndo_normal }
+
+if (keyboard_check_released(ord("D"))){   global.velG = 0 ; sprite_index = spr_corredor_parado }
+if (keyboard_check_released(ord("A"))){   global.velG = 0 ; sprite_index = spr_corredor_parado }
+
+if (keyboard_check_pressed(vk_right) and estado = "normal"){ instance_create_layer(x+40,y - 62,"Instances", Obj_soco) ; estado = "soco" }
+
+
+
+if (global.velG > 6){
+	sprite_index = spr_core_correndo_rap
+}	
+
+
+if estado == "soco"{
+sprite_index = spr_core_socando
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
