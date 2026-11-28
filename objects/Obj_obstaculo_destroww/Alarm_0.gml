@@ -1,0 +1,1 @@
+global.velG = Obj_corredor.velx

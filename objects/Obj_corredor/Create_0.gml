@@ -6,3 +6,5 @@ yvelmin = -7
 yvelmax = 100
 
 velx = 5
+
+alarm[1] = 300 //aumentando a velocidade

@@ -1,1 +1,3 @@
-alarm[0] = 120 // gerando obstaculos
+geracao = 120
+
+alarm[0] = geracao// gerando obstaculos
