@@ -1,1 +1,1 @@
-global.velG = Obj_corredor.velx
+Obj_corredor.velx = Obj_corredor.velx2 
