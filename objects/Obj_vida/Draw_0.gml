@@ -1,7 +1,7 @@
 draw_self()
 //var cor_ant = draw_get_colour()
 draw_set_font(Fnt_vida)
-
+state = clamp(state,0,5)
 
 switch state{
 	

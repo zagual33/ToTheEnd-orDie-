@@ -1,7 +1,7 @@
 global.velG= 0;
 
 
-
+global.vidamax = 0
 
 
 
