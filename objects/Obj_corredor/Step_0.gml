@@ -1,6 +1,6 @@
 if estado != "dead"{
 
-		show_debug_message(estado)
+		
 
 		if global.velG < 0 image_xscale = -1
 		else if global.velG > 0 image_xscale = 1
@@ -64,11 +64,20 @@ if estado != "dead"{
 			if 	Obj_vida.state  == 5 {//morreu
 		
 		Obj_corredor.velx = 0
-		
+		global.velG = 0
 		Obj_corredor.estado ="dead"
 		  }
 
 }
+show_debug_message(estado)
+
+if (estado == "dead" and ex == false){
+sprite_index = spr_c_morto
+ex = true
+alarm[0] = 120
+
+}
+
 
 
 

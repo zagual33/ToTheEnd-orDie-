@@ -1,1 +1,1 @@
-//velx = 5
+room_restart()

@@ -1,3 +1,1 @@
-live = Obj_vida.state
-
-
+morto = 0
