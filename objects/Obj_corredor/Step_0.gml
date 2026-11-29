@@ -42,7 +42,7 @@ if (keyboard_check_pressed(ord("A"))){   global.velG = -2 ;sprite_index = spr_co
 if (keyboard_check_released(ord("D"))){   global.velG = 0 ; sprite_index = spr_corredor_parado }
 if (keyboard_check_released(ord("A"))){   global.velG = 0 ; sprite_index = spr_corredor_parado }
 
-if (keyboard_check_pressed(vk_right) and estado = "normal"){ instance_create_layer(x+40,y - 62,"Instances", Obj_soco) ; estado = "soco" }
+if (keyboard_check_pressed(vk_right) and estado = "normal" and cowdon_soco == 0){ instance_create_layer(x+40,y - 62,"Instances", Obj_soco) ; estado = "soco" ; cowdon_soco = 1; alarm[2] = 45}
 
 
 

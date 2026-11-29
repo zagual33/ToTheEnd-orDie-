@@ -28,7 +28,7 @@
   ],
   "name":"spr_core_esfaqueando",
   "nineSlice":null,
-  "origin":4,
+  "origin":7,
   "parent":{
     "name":"corredor(player)",
     "path":"folders/Sprites/corredor(player).yy",
@@ -96,7 +96,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":25,
-    "yorigin":31,
+    "yorigin":63,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

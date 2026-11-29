@@ -11,3 +11,5 @@ velx = 5
 
 alarm[1] = 300 //aumentando a velocidade
 estado = "normal"
+
+cowdon_soco = 0

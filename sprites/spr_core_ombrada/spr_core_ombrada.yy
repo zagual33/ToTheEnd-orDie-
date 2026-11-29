@@ -28,7 +28,7 @@
   ],
   "name":"spr_core_ombrada",
   "nineSlice":null,
-  "origin":4,
+  "origin":7,
   "parent":{
     "name":"corredor(player)",
     "path":"folders/Sprites/corredor(player).yy",
@@ -96,7 +96,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":17,
-    "yorigin":35,
+    "yorigin":70,
   },
   "swatchColours":null,
   "swfPrecision":0.5,
