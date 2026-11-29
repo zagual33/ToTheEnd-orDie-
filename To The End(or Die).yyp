@@ -62,6 +62,7 @@
     {"id":{"name":"Room_menu","path":"rooms/Room_menu/Room_menu.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Scr_gerenciiadro","path":"scripts/Scr_gerenciiadro/Scr_gerenciiadro.yy",},},
+    {"id":{"name":"Spr__fundo_1","path":"sprites/Spr__fundo_1/Spr__fundo_1.yy",},},
     {"id":{"name":"spr_c_morto","path":"sprites/spr_c_morto/spr_c_morto.yy",},},
     {"id":{"name":"Spr_colisor","path":"sprites/Spr_colisor/Spr_colisor.yy",},},
     {"id":{"name":"spr_core_correndo_rap","path":"sprites/spr_core_correndo_rap/spr_core_correndo_rap.yy",},},
