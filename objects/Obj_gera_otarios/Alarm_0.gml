@@ -13,5 +13,5 @@ else
 }
 
 
-var i = choose(0.2,0.5,0.8,1, 1.2)
+var i = choose(1,2,3,1.5,2.5, 0.5)
 alarm[0] = 200*i

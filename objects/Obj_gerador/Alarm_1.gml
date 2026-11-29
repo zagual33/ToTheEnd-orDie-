@@ -1,4 +1,4 @@
-instance_create_layer(x,y-30,"Instances",Obj_bomba)
-
-var i = choose(1.5,3,5,7,8)
-alarm[0] = 180*i
+instance_create_layer(x,y-50,"Instances",Obj_bomba)
+show_message("bomba")
+var i = choose(3,4,5,2.5,2.5)
+alarm[1] = 100*i

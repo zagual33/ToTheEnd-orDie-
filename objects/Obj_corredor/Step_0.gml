@@ -7,7 +7,7 @@ if estado != "dead"{
 		var up = keyboard_check_pressed(vk_space)
 		var chao = place_meeting(x,y+1,Obj_colison)
 
-		show_debug_message(velx)
+		//show_debug_message(velx)
 		yvel += g
 
 
@@ -69,7 +69,7 @@ if estado != "dead"{
 		  }
 
 }
-show_debug_message(estado)
+//show_debug_message(estado)
 
 if (estado == "dead" and ex == false){
 sprite_index = spr_c_morto
