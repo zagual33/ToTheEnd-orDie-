@@ -44,6 +44,7 @@
   "name":"To The End(or Die)",
   "resources":[
     {"id":{"name":"Fnt_brutal","path":"fonts/Fnt_brutal/Fnt_brutal.yy",},},
+    {"id":{"name":"Fnt_vida","path":"fonts/Fnt_vida/Fnt_vida.yy",},},
     {"id":{"name":"Obj_colison","path":"objects/Obj_colison/Obj_colison.yy",},},
     {"id":{"name":"Obj_corredor","path":"objects/Obj_corredor/Obj_corredor.yy",},},
     {"id":{"name":"Obj_gera_otarios","path":"objects/Obj_gera_otarios/Obj_gera_otarios.yy",},},
