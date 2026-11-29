@@ -73,7 +73,7 @@ show_debug_message(estado)
 
 if (estado == "dead" and ex == false){
 sprite_index = spr_c_morto
-ex = true
+
 alarm[0] = 120
 
 }

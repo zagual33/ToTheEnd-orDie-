@@ -1,0 +1,1 @@
+if estado == "dead" room_restart()

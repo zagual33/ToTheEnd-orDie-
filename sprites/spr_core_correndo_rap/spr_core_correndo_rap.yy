@@ -26,7 +26,7 @@
   ],
   "name":"spr_core_correndo_rap",
   "nineSlice":null,
-  "origin":6,
+  "origin":7,
   "parent":{
     "name":"corredor(player)",
     "path":"folders/Sprites/corredor(player).yy",
@@ -87,7 +87,7 @@
     ],
     "visibleRange":null,
     "volume":1.0,
-    "xorigin":0,
+    "xorigin":29,
     "yorigin":70,
   },
   "swatchColours":null,
