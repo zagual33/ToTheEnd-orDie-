@@ -79,6 +79,7 @@
     {"id":{"name":"Spr_otario1","path":"sprites/Spr_otario1/Spr_otario1.yy",},},
     {"id":{"name":"Spr_otario2_fodido","path":"sprites/Spr_otario2_fodido/Spr_otario2_fodido.yy",},},
     {"id":{"name":"Spr_otario2","path":"sprites/Spr_otario2/Spr_otario2.yy",},},
+    {"id":{"name":"Spr_pista_de_cirrida","path":"sprites/Spr_pista_de_cirrida/Spr_pista_de_cirrida.yy",},},
     {"id":{"name":"Spr_soco","path":"sprites/Spr_soco/Spr_soco.yy",},},
     {"id":{"name":"Spri_bomba","path":"sprites/Spri_bomba/Spri_bomba.yy",},},
   ],
