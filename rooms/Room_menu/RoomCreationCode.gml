@@ -1,0 +1,1 @@
+if room = Room_menu audio_play_sound(snd_menu, 0, 1)
