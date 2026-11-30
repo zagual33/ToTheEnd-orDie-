@@ -73,6 +73,7 @@
     {"id":{"name":"Room_menu","path":"rooms/Room_menu/Room_menu.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"Scr_gerenciiadro","path":"scripts/Scr_gerenciiadro/Scr_gerenciiadro.yy",},},
+    {"id":{"name":"snd_crack","path":"sounds/snd_crack/snd_crack.yy",},},
     {"id":{"name":"snd_jogo","path":"sounds/snd_jogo/snd_jogo.yy",},},
     {"id":{"name":"snd_menu","path":"sounds/snd_menu/snd_menu.yy",},},
     {"id":{"name":"snd_morte","path":"sounds/snd_morte/snd_morte.yy",},},
@@ -111,8 +112,8 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"roomId":{"name":"Room_menu","path":"rooms/Room_menu/Room_menu.yy",},},
+    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"roomId":{"name":"Rm_tutorial","path":"rooms/Rm_tutorial/Rm_tutorial.yy",},},
     {"roomId":{"name":"Rm_final","path":"rooms/Rm_final/Rm_final.yy",},},
   ],
