@@ -1,1 +1,1 @@
-room_goto(Rm_tutorial)
+global.transition = 1

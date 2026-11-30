@@ -16,3 +16,4 @@ else
  x -= global.velG 
 }}
 }
+depth = 100

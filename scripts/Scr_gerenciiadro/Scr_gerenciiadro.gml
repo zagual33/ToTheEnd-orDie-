@@ -3,8 +3,7 @@ global.velG= 0;
 
 global.vidamax = 0
 
-
-
+global.transition = 0
 
 
 
