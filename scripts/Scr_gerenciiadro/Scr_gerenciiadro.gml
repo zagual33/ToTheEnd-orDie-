@@ -4,7 +4,7 @@ global.velG= 0;
 global.vidamax = 0
 
 
-
+global.goto_room = 0
 
 
 

@@ -20,7 +20,7 @@
     {"$GMFolder":"","%Name":"Linhas do tempo","folderPath":"folders/Linhas do tempo.yy","name":"Linhas do tempo","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objetos","folderPath":"folders/Objetos.yy","name":"Objetos","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"gerenciamento","folderPath":"folders/Objetos/gerenciamento.yy","name":"gerenciamento","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"menu","folderPath":"folders/Objetos/menu.yy","name":"menu","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"menu","folderPath":"folders/Objetos/gerenciamento/menu.yy","name":"menu","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obstaculos","folderPath":"folders/Objetos/obstaculos.yy","name":"obstaculos","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"otarios","folderPath":"folders/Objetos/otarios.yy","name":"otarios","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"player","folderPath":"folders/Objetos/player.yy","name":"player","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -43,7 +43,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2026.1.0.27",
   },
   "name":"To The End(or Die)",
   "resources":[
@@ -67,6 +67,7 @@
     {"id":{"name":"Obj_soco","path":"objects/Obj_soco/Obj_soco.yy",},},
     {"id":{"name":"Obj_tutorial","path":"objects/Obj_tutorial/Obj_tutorial.yy",},},
     {"id":{"name":"Obj_vida","path":"objects/Obj_vida/Obj_vida.yy",},},
+    {"id":{"name":"Rm_final","path":"rooms/Rm_final/Rm_final.yy",},},
     {"id":{"name":"Rm_tutorial","path":"rooms/Rm_tutorial/Rm_tutorial.yy",},},
     {"id":{"name":"Room_menu","path":"rooms/Room_menu/Room_menu.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
@@ -110,6 +111,7 @@
     {"roomId":{"name":"Room_menu","path":"rooms/Room_menu/Room_menu.yy",},},
     {"roomId":{"name":"Rm_tutorial","path":"rooms/Rm_tutorial/Rm_tutorial.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"Rm_final","path":"rooms/Rm_final/Rm_final.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

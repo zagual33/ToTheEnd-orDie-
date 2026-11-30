@@ -13,7 +13,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"menu",
-    "path":"folders/Objetos/menu.yy",
+    "path":"folders/Objetos/gerenciamento/menu.yy",
   },
   "parentObjectId":null,
   "persistent":false,
