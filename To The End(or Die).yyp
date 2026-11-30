@@ -65,6 +65,7 @@
     {"id":{"name":"Obj_paly","path":"objects/Obj_paly/Obj_paly.yy",},},
     {"id":{"name":"Obj_progress","path":"objects/Obj_progress/Obj_progress.yy",},},
     {"id":{"name":"Obj_soco","path":"objects/Obj_soco/Obj_soco.yy",},},
+    {"id":{"name":"obj_transition","path":"objects/obj_transition/obj_transition.yy",},},
     {"id":{"name":"Obj_tutorial","path":"objects/Obj_tutorial/Obj_tutorial.yy",},},
     {"id":{"name":"Obj_vida","path":"objects/Obj_vida/Obj_vida.yy",},},
     {"id":{"name":"Rm_final","path":"rooms/Rm_final/Rm_final.yy",},},
