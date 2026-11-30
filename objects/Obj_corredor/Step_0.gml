@@ -1,7 +1,7 @@
 if estado != "dead"{
 
 		
-
+         
 		if global.velG < 0 image_xscale = -1
 		else if global.velG > 0 image_xscale = 1
 		var up = keyboard_check_pressed(vk_space)
@@ -72,8 +72,11 @@ if estado != "dead"{
 //show_debug_message(estado)
 
 if (estado == "dead" and ex == false){
-sprite_index = spr_c_morto
 
+sprite_index = spr_c_morto
+audio_stop_all()
+audio_play_sound(snd_morte, 0, 0)
+	ex = true
 alarm[0] = 120
 
 }
